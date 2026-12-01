@@ -152,6 +152,7 @@ The services can also be called by hand once `sensing_node` is running, for exam
 
 ## Status and limitations
 
+- The MuJoCo example was verified on 1 December 2026 from a fresh clone in a clean virtual environment (macOS arm64, Python 3.11, mujoco 4.1.0, installed from `mujoco_example/requirements.txt`): the headless run and the `--record` run both pass. The viewer option (`--view`) was not confirmed to work: it keeps the window open until it is closed by hand, and no complete run was observed.
 - This is research code written for ROS 1. In this environment ROS is not installed, so the C++ package was not built and the launch file was not run. Only the MuJoCo example was run; its output is shown above.
 - The package manifest is on disk as `sensing_node/package.xmll` and must be available as `package.xml` for catkin to recognise the package.
 - The RViz configuration `usbcam_alvar.rviz` that the launch file loads from the `usb_cam` package is not part of this repository. Without it, remove the `-d` argument or supply your own configuration.

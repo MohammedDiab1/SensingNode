@@ -1,0 +1,8 @@
+# Tested with Python 3.11, mujoco 4.0.1, opencv-contrib-python 5.1.0, numpy 2.4.6
+mujoco>=3.3
+numpy
+opencv-contrib-python>=4.7
+robot_descriptions
+# only needed for --record
+imageio
+imageio-ffmpeg
